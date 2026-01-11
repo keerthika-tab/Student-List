@@ -1,0 +1,152 @@
+/* General Page Styling */
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #e5e0ff; /* soft lavender background */
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #4b0082; /* royal purple */
+  padding: 15px 30px;
+  display: flex;
+  gap: 25px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+nav a {
+  color: #f3f4f7; /* sapphire links */
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Layout Container */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f7ff; /* soft white lavender card */
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1, h2 {
+  color: #2e0854; /* dark royal purple */
+  margin-bottom: 24px;
+  font-size: 1.8rem;
+  padding-left: 40px;
+}
+
+/* Add Student Form */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 40px;
+  padding-right: 45px;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+form input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #b39ddb; /* soft royal border */
+  font-size: 1rem;
+}
+
+form button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  background-color: #d076e4; /* sapphire blue button */
+  color: white; 
+  transition: all 0.2s ease;
+}
+
+form button:hover {
+  background-color: #9065b8; /* darker sapphire hover */
+}
+
+/* Student List Item */
+.student-item {
+  background: #f3f0ff; /* soft lavender card */
+  margin-bottom: 16px;
+  padding: 16px 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  margin-right: 40px;
+  border: 1px solid #d1c4e9; /* soft royal border */
+}
+
+/* Name & Roll container */
+.student-info {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Student Name */
+.student-name {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+  color: #4b0082; /* royal purple */
+}
+
+/* Roll Number */
+.student-roll {
+  font-size: 0.95rem;
+  color: #6a4ca5; /* softer royal color */
+}
+
+/* Buttons */
+.add-btn, .remove-btn {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+/* Add to Favourite */
+.add-btn {
+  background-color: #441f8e; /* sapphire blue */
+  color: white;
+}
+
+.add-btn:disabled {
+  background-color: #4682b4; /* muted sapphire */
+  cursor: not-allowed;
+}
+
+/* Remove Button */
+.remove-btn {
+  background-color: #b22222; /* crimson red */
+  color: #fff;
+}
+
+button:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Empty message */
+.empty-msg {
+  text-align: center;
+  color: #4b0082;
+  font-size: 1.2rem;
+  margin-top: 50px;
+}
